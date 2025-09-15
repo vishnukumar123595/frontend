@@ -20,7 +20,6 @@ const Chat: React.FC<ChatProps> = ({ messages, onSendMessage }) => {
         onSendMessage(input);
         setInput('');
     };
-
     return (
         <div className="flex flex-col h-full p-4">
             <div className="flex-1 overflow-y-auto mb-4 space-y-2">
